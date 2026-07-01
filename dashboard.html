@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #333;
+            padding-bottom: 30px;
+        }
+
+        header {
+            background: #0d6efd;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            font-size: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .logout-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .logout-btn:hover {
+            background: #bd2130;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        /* Student Profile Card */
+        .profile-card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .profile-card img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid #0d6efd;
+            padding: 3px;
+            margin-bottom: 10px;
+        }
+
+        .profile-card h2 {
+            color: #0d6efd;
+            font-size: 22px;
+            margin-bottom: 5px;
+        }
+
+        .profile-card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 15px;
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        /* Routine & Report Section */
+        .section-title {
+            font-size: 18px;
+            color: #0d6efd;
+            margin: 15px 0 10px;
+            font-weight: bold;
+        }
+
+        .data-card {
+            background: white;
+            padding: 15px;
+            border-radius: 16px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 15px;
+        }
+
+        .routine-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+
+        .routine-table th, .routine-table td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .routine-table th {
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .status-badge {
+            background: #28a745;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Header -->
+    <header>
+        <span>Al Sufiaan Portal</span>
+        <button class="logout-btn" onclick="window.location='index.html'">Logout</button>
+    </header>
+
+    <div class="container">
+        
+        <!-- Student Quick Info -->
+        <div class="profile-card">
+            <img src="1000186969.png" alt="School Logo">
+            <h2>Welcome Student!</h2>
+            <p>Al Sufiaan English School</p>
+            
+            <div class="info-grid">
+                <div><strong>Class:</strong> LKG - A</div>
+                <div><strong>Roll No:</strong> 05</div>
+                <div><strong>Admit No:</strong> AS-2026-09</div>
+                <div><strong>Attendance:</strong> 92%</div>
+            </div>
+        </div>
+
+        <!-- Today's Class Routine -->
+        <div class="section-title">Today's Class Routine</div>
+        <div class="data-card">
+            <table class="routine-table">
+                <tr>
+                    <th>Period</th>
+                    <th>Subject</th>
+                    <th>Time</th>
+                </tr>
+                <tr>
+                    <td>1st</td>
+                    <td>English Rhymes</td>
+                    <td>08:30 AM</td>
+                </tr>
+                <tr>
+                    <td>2nd</td>
+                    <td>Mathematics</td>
+                    <td>09:15 AM</td>
+                </tr>
+                <tr>
+                    <td>3rd</td>
+                    <td>Handwriting</td>
+                    <td>10:00 AM</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Notification / Exam Result Status -->
+        <div class="section-title">Academic Status</div>
+        <div class="data-card" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 15px; font-weight: 500;">Class Test Result Sheets</span>
+            <span class="status-badge">Released</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
